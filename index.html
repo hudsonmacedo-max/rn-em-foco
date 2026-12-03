@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RN em Foco | Descubra o Rio Grande do Norte</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <a href="#inicio" class="logo">
+            RN em <span>Foco</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="#inicio">Início</a>
+            <a href="#destinos">Destinos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="banner" id="inicio">
+            <div class="banner-conteudo">
+                <h1>Descubra o Rio Grande do Norte</h1>
+
+                <p>
+                    Explore praias, paisagens e destinos
+                    incríveis do litoral potiguar.
+                </p>
+
+                <a href="#destinos" class="botao">
+                    Explorar destinos
+                </a>
+            </div>
+        </section>
+
+        <!-- DESTINOS -->
+        <section class="destinos" id="destinos">
+
+            <div class="titulo-secao">
+                <h2>Explore o litoral potiguar</h2>
+
+                <p>
+                    Descubra paisagens incríveis e conheça
+                    os destinos do nosso estado.
+                </p>
+            </div>
+
+            <!-- PESQUISA -->
+            <div class="pesquisa">
+                <input
+                    type="search"
+                    id="campo-pesquisa"
+                    placeholder="Pesquisar destino..."
+                    aria-label="Pesquisar destino"
+                >
+            </div>
+
+            <!-- CARTÕES -->
+            <div class="lista-destinos" id="lista-destinos">
+
+                <article class="cartao"
+                    data-nome="Genipabu">
+                    <img
+                        src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+                        alt="Paisagem de praia e mar"
+                    >
+
+                    <div class="cartao-conteudo">
+                        <h3>Genipabu</h3>
+                        <p>Dunas, lagoas e paisagens naturais.</p>
+                        <button class="botao-detalhes"
+                            data-destino="Genipabu">
+                            Conhecer destino
+                        </button>
+                    </div>
+                </article>
+
+                <article class="cartao"
+                    data-nome="Praia da Pipa">
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                        alt="Praia de águas claras"
+                    >
+
+                    <div class="cartao-conteudo">
+                        <h3>Praia da Pipa</h3>
+                        <p>Falésias, praias e natureza.</p>
+                        <button class="botao-detalhes"
+                            data-destino="Praia da Pipa">
+                            Conhecer destino
+                        </button>
+                    </div>
+                </article>
+
+                <article class="cartao"
+                    data-nome="Maracajaú">
+                    <img
+                        src="https://images.unsplash.com/photo-1518837695005-2083093ee35b"
+                        alt="Mar e paisagem costeira"
+                    >
+
+                    <div class="cartao-conteudo">
+                        <h3>Maracajaú</h3>
+                        <p>Águas claras e piscinas naturais.</p>
+                        <button class="botao-detalhes"
+                            data-destino="Maracajaú">
+                            Conhecer destino
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="mensagem-vazia" hidden>
+                Nenhum destino encontrado.
+            </p>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="sobre" id="sobre">
+            <h2>Sobre o RN em Foco</h2>
+
+            <p>
+                O RN em Foco é um projeto de divulgação
+                turística que apresenta as belezas do
+                litoral do Rio Grande do Norte.
+            </p>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contato" id="contato">
+            <h2>Conheça o nosso estado</h2>
+            <p>Explore, descubra e valorize o litoral potiguar.</p>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <h3>RN em Foco</h3>
+        <p>Descubra o melhor do litoral potiguar.</p>
+        <p>Projeto acadêmico - Autoria Web</p>
+        <p>© 2026 RN em Foco</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

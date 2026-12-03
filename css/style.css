@@ -1,0 +1,520 @@
+
+/* ========================================
+   RN EM FOCO - ESTILO PRINCIPAL
+   Design responsivo
+======================================== */
+
+/* 1. CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    font-family: 'Inter', Arial, sans-serif;
+    color: #263238;
+    background-color: #F5F1E8;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* 2. CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    min-height: 76px;
+    padding: 14px clamp(20px, 6vw, 90px);
+    background-color: #123B50;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    color: #FFFFFF;
+    font-size: clamp(21px, 2vw, 27px);
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #E6B76C;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 3vw, 35px);
+}
+
+.menu a {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #E6B76C;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: #FFFFFF;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* 3. BANNER PRINCIPAL */
+
+.banner {
+    width: 100%;
+    min-height: clamp(400px, 55vw, 620px);
+    padding: 70px clamp(20px, 8vw, 120px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #FFFFFF;
+
+    background:
+        linear-gradient(
+            rgba(10, 37, 50, 0.62),
+            rgba(10, 37, 50, 0.62)
+        ),
+        url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21")
+        center / cover no-repeat;
+}
+
+.banner-conteudo {
+    width: 100%;
+    max-width: 850px;
+}
+
+.banner h1 {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: clamp(15px, 1.7vw, 19px);
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 7px;
+    background-color: #E6B76C;
+    color: #123B50;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+
+/* 4. SEÇÃO DE DESTINOS */
+
+.destinos {
+    width: 100%;
+    padding: clamp(45px, 7vw, 85px) 20px;
+    background-color: #F5F1E8;
+}
+
+.titulo-secao {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.titulo-secao h2,
+.sobre h2,
+.contato h2 {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #123B50;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.titulo-secao p {
+    color: #52636A;
+    font-size: clamp(14px, 1.5vw, 17px);
+}
+
+
+/* 5. CAMPO DE PESQUISA */
+
+.pesquisa {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto 40px;
+}
+
+.pesquisa input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 17px;
+
+    border: 1px solid #D5D0C5;
+    border-radius: 8px;
+    outline: none;
+
+    background-color: #FFFFFF;
+    color: #263238;
+}
+
+.pesquisa input:focus {
+    border-color: #168C91;
+    box-shadow: 0 0 0 3px rgba(22, 140, 145, 0.15);
+}
+
+
+/* 6. GRADE DOS DESTINOS */
+
+.lista-destinos {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.cartao {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+
+    background-color: #FFFFFF;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(18, 59, 80, 0.09);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(18, 59, 80, 0.15);
+}
+
+.cartao img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.cartao-conteudo {
+    padding: clamp(17px, 2vw, 24px);
+}
+
+.cartao-conteudo h3 {
+    color: #123B50;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: clamp(19px, 2vw, 23px);
+    margin-bottom: 8px;
+}
+
+.cartao-conteudo p {
+    color: #52636A;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.botao-detalhes {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #168C91;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-detalhes:hover {
+    background-color: #123B50;
+}
+
+#mensagem-vazia {
+    text-align: center;
+    margin-top: 25px;
+    color: #52636A;
+}
+
+
+/* 7. SOBRE */
+
+.sobre {
+    width: 100%;
+    padding: clamp(45px, 7vw, 85px) 20px;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.sobre p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #52636A;
+    font-size: clamp(15px, 1.6vw, 18px);
+}
+
+
+/* 8. CONTATO */
+
+.contato {
+    width: 100%;
+    padding: clamp(45px, 7vw, 80px) 20px;
+    background-color: #168C91;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.contato h2 {
+    color: #FFFFFF;
+}
+
+.contato p {
+    font-size: clamp(15px, 1.6vw, 18px);
+}
+
+
+/* 9. RODAPÉ */
+
+.rodape {
+    width: 100%;
+    padding: 35px 20px;
+    background-color: #123B50;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.rodape h3 {
+    color: #E6B76C;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.rodape p {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #E5E9EB;
+}
+
+
+/* ========================================
+   10. TABLETS
+   De 769px até 1024px
+======================================== */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .cabecalho {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .lista-destinos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .banner {
+        min-height: 460px;
+    }
+
+}
+
+
+/* ========================================
+   11. CELULARES
+   Até 768px
+======================================== */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        min-height: 68px;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 8px 0 12px;
+    }
+
+    .menu.aberto {
+        display: flex;
+    }
+
+    .menu a {
+        width: 100%;
+        padding: 11px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .banner {
+        min-height: 400px;
+        padding: 55px 22px;
+        background-position: center;
+    }
+
+    .banner h1 {
+        font-size: clamp(30px, 7vw, 42px);
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+    .lista-destinos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .cartao-conteudo {
+        padding: 16px;
+    }
+
+}
+
+
+/* ========================================
+   12. CELULARES PEQUENOS
+   Até 480px
+======================================== */
+
+@media (max-width: 480px) {
+
+    .cabecalho {
+        padding: 12px 16px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .banner {
+        min-height: 360px;
+        padding: 45px 18px;
+    }
+
+    .banner h1 {
+        font-size: clamp(28px, 8vw, 34px);
+    }
+
+    .banner p {
+        font-size: 15px;
+    }
+
+    .destinos,
+    .sobre,
+    .contato {
+        padding: 45px 17px;
+    }
+
+    .titulo-secao {
+        margin-bottom: 28px;
+    }
+
+    .lista-destinos {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .cartao img {
+        aspect-ratio: 16 / 10;
+    }
+
+    .cartao-conteudo {
+        padding: 19px;
+    }
+
+    .botao-detalhes {
+        min-height: 46px;
+    }
+
+    .rodape {
+        padding: 30px 17px;
+    }
+
+}
+
+
+/* ========================================
+   13. MONITORES GRANDES
+   Acima de 1440px
+======================================== */
+
+@media (min-width: 1441px) {
+
+    .cabecalho {
+        padding-left: max(90px, calc((100% - 1400px) / 2));
+        padding-right: max(90px, calc((100% - 1400px) / 2));
+    }
+
+    .lista-destinos {
+        max-width: 1300px;
+        gap: 35px;
+    }
+
+}
